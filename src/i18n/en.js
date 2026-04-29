@@ -1,0 +1,9 @@
+export default {
+  app: { title: 'Goal Tracker', dashboard: 'Dashboard', goals: 'Goals', categories: 'Categories', settings: 'Settings', newGoal: 'New Goal' },
+  dashboard: { stats: 'Statistics', overallProgress: 'Active Goals', completedGoals: 'Completed', streak: 'Day Streak', xpPoints: 'XP Points', quickActions: 'Quick Actions', activeGoals: 'Active Goals', completedPreview: 'Recently Completed', noActiveGoals: 'No active goals yet', startTracking: 'Create your first goal!', createGoal: 'New Goal', viewAllGoals: 'View All' },
+  goals: { title: 'All Goals', all: 'All', active: 'Active', completed: 'Completed', paused: 'Paused', search: 'Search goals...', newest: 'Newest', progress: 'Progress', noGoals: 'No goals found', createFirst: 'Create your first goal' },
+  goal: { create: 'Create Goal', edit: 'Edit Goal', title: 'Title', category: 'Category', type: 'Type', target: 'Target', startDate: 'Start Date', endDate: 'End Date', notes: 'Notes', markProgress: '+1', pause: 'Pause', resume: 'Resume', complete: 'Complete', delete: 'Delete', status: 'Status', created: 'Created', history: 'History', addEntry: 'Add Progress', confirmDelete: 'Delete this goal?', required: 'Required', health: 'Health', study: 'Study', work: 'Work', personal: 'Personal', finance: 'Finance', other: 'Other', daily: 'Daily', count: 'Count', time: 'Time' },
+  categories: { title: 'Categories', activeGoals: 'Active', completedGoals: 'Completed', totalProgress: 'Progress' },
+  settings: { title: 'Settings', appearance: 'Appearance', theme: 'Theme', light: 'Light', dark: 'Dark', language: 'Language', direction: 'Direction' },
+  notFound: { title: '404', message: 'Page not found', goHome: 'Go Home' }
+}
